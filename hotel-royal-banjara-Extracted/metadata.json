@@ -1,0 +1,7 @@
+{
+  "name": "Hotel Royal Banjara - Premium Dining",
+  "description": "A luxury, royal-themed restaurant website for Hotel Royal Banjara, featuring a premium menu, elegant gallery, and seamless reservation experience.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
